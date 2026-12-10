@@ -59,7 +59,7 @@ photos:
   - src: https://images.theplist.com.au/indian-wells-now-fossil.jpg
     caption: "NOW: The famous palm frond, which turns out to be a 40-million-year-old fossil. It also survived."
 date: '2026-11-24'
-order: 0
+order: 1
 ---
 
 If you remember Brashes, Katies, Grannie Maes or Copperart and have wanted to live in an 80s shopping centre, then OMG this is the BEST HOUSE EVER!! It is over the top in every way, shape and form, and a pure delight from top to bottom. Except for the palm frond on the wall. We have no idea why that was a design choice. We'll get to it.
