@@ -61,7 +61,7 @@ photos:
   - src: https://images.theplist.com.au/cooma-location.jpg
     caption: The view over Cooma, with the house pinned down the bottom. From up here it looks like it's landed and is waiting for the others
 date: '2026-12-10'
-order: 0
+order: 1
 ---
 
 It's round. It is freakin' round! Why are there so many round houses in Australia? We don't get it. This is the third one on the site, after the [Minchinbury Round House](/post/round-house-minchinbury) and the [Round Disco House in Bayview Heights](/post/the-round-disco-house-bayview-heights), and they keep turning up in our inbox like the country made a bulk order in 1978 and is still working through it.
